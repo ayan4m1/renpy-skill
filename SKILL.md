@@ -26,12 +26,13 @@ table of contents in `references/docs/INDEX.md`.
    - The pages are long. Read just the section you need (Grep with `-n`,
      then Read with offset/limit). Don't load a whole 100 KB page.
    - Use the topic map below to pick the right page.
-   If the docs and your memory disagree, trust the docs. If the user's project
-   targets an older Ren'Py, check `incompatible.md` and `changelog.md` for when
-   a feature appeared or changed.
+     If the docs and your memory disagree, trust the docs. If the user's project
+     targets an older Ren'Py, check `incompatible.md` and `changelog.md` for when
+     a feature appeared or changed.
 
 2. **Look at the project before writing code.** A typical project looks like
    this:
+
    ```
    <project>/
      game/
@@ -42,50 +43,51 @@ table of contents in `references/docs/INDEX.md`.
        images/  audio/  gui/  tl/   # auto-imported images, sound, GUI art, translations
      traceback.txt / errors.txt / lint.txt    # written when something goes wrong
    ```
+
    Follow the conventions already used in the project: its character variable
    names, its image naming scheme, its use of `gui.*` variables vs. raw values,
    and its file layout. Ren'Py loads every `.rpy` under `game/`, so new code
    can go in a new file. Don't cram it into `script.rpy`.
 
 3. **Verify.** When a Ren'Py SDK is available, run lint after making changes,
-   and run the game or tests if they're relevant (see *Tooling* below). Lint
+   and run the game or tests if they're relevant (see _Tooling_ below). Lint
    catches undefined images, bad jumps, missing characters, and a lot more.
    Ren'Py reports parse and runtime errors in `traceback.txt`/`errors.txt` in
    the project directory, so read those when a run fails.
 
 ## Topic map (task → doc page in `references/docs/`)
 
-| Task | Pages |
-|---|---|
-| New to Ren'Py / overall flow | `quickstart.md`, `language_basics.md`, `lifecycle.md` |
-| Dialogue, characters, text speed, NVL | `dialogue.md`, `nvl_mode.md`, `multiple.md`, `bubble.md`, `character_callbacks.md` |
-| Labels, jump/call/return, special labels (`splashscreen`, `after_load`…) | `label.md` |
-| Choices/menus, if/while | `menus.md`, `conditional.md` |
-| Variables, `define` vs `default`, `init python`, stores, pip packages | `python.md`, `statement_equivalents.md`, `ren_py.md` |
-| Showing images, `scene`/`show`/`hide`, image tags/attributes, images dir | `displaying_images.md` |
-| Layered sprites (outfits/expressions) | `layeredimage.md`, `side_image.md` |
-| Displayables (Image, Solid, Composite, Frame, Movie, ConditionSwitch…) | `displayables.md` |
-| Transforms & ATL animation; position/zoom/alpha properties | `transforms.md`, `transform_properties.md` |
-| Transitions (`with dissolve`, Fade, ImageDissolve, MoveTransition) | `transitions.md` |
-| Text tags, interpolation `[var]`, fonts, ruby, outlines | `text.md`, `custom_text_tags.md`, `textshaders.md` |
-| Screens/UI: textbutton, imagebutton, vbox, viewport, bar, input | `screens.md`, `screen_actions.md`, `screen_python.md`, `screen_special.md`, `screen_optimization.md` |
-| Restyling menus/textbox; GUI generator variables | `gui.md`, `gui_advanced.md`, `style.md`, `style_properties.md` |
-| `config.*` / `preferences.*` / store variables | `config.md`, `preferences.md`, `store_variables.md` |
-| Music, sound, voice, movies | `audio.md`, `audio_filters.md`, `voice.md`, `movie.md` |
-| Save/load, rollback, persistent unlocks | `save_load_rollback.md`, `persistent.md` |
-| Gallery, music room, replays, achievements, history log | `rooms.md`, `achievement.md`, `history.md` |
-| Text input, drag-and-drop, keymap, mouse cursors, gestures | `input.md`, `drag_drop.md`, `keymap.md`, `mouse.md`, `gesture.md` |
-| Translation / localization | `translation.md` |
-| Colors, shaders, matrixcolor, 3D stage, Live2D | `color_class.md`, `matrixcolor.md`, `model.md`, `3dstage.md`, `live2d.md` |
-| Custom displayables / statements | `cdd.md`, `cds.md` |
-| Misc `renpy.*` functions (random, notify, pause, quit…) | `other.md`, `file_python.md` |
-| Debugging, console, reload, warp, lint | `developer_tools.md`, `director.md`, `problems.md` |
-| Automated tests | `testcases.md` |
-| CLI automation / CI | `cli.md`, `launcher.md` |
-| Build & distribute (PC/Mac/Linux), archives, updater | `build.md`, `updater.md`, `splashscreen_presplash.md` |
-| Mobile & web | `android.md`, `ios.md`, `web.md`, `chromeos.md`, `downloader.md`, `iap.md` |
-| Accessibility, self-voicing | `self_voicing.md` |
-| Version differences / upgrading old projects | `incompatible.md`, `changelog.md` |
+| Task                                                                     | Pages                                                                                                |
+| ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| New to Ren'Py / overall flow                                             | `quickstart.md`, `language_basics.md`, `lifecycle.md`                                                |
+| Dialogue, characters, text speed, NVL                                    | `dialogue.md`, `nvl_mode.md`, `multiple.md`, `bubble.md`, `character_callbacks.md`                   |
+| Labels, jump/call/return, special labels (`splashscreen`, `after_load`…) | `label.md`                                                                                           |
+| Choices/menus, if/while                                                  | `menus.md`, `conditional.md`                                                                         |
+| Variables, `define` vs `default`, `init python`, stores, pip packages    | `python.md`, `statement_equivalents.md`, `ren_py.md`                                                 |
+| Showing images, `scene`/`show`/`hide`, image tags/attributes, images dir | `displaying_images.md`                                                                               |
+| Layered sprites (outfits/expressions)                                    | `layeredimage.md`, `side_image.md`                                                                   |
+| Displayables (Image, Solid, Composite, Frame, Movie, ConditionSwitch…)   | `displayables.md`                                                                                    |
+| Transforms & ATL animation; position/zoom/alpha properties               | `transforms.md`, `transform_properties.md`                                                           |
+| Transitions (`with dissolve`, Fade, ImageDissolve, MoveTransition)       | `transitions.md`                                                                                     |
+| Text tags, interpolation `[var]`, fonts, ruby, outlines                  | `text.md`, `custom_text_tags.md`, `textshaders.md`                                                   |
+| Screens/UI: textbutton, imagebutton, vbox, viewport, bar, input          | `screens.md`, `screen_actions.md`, `screen_python.md`, `screen_special.md`, `screen_optimization.md` |
+| Restyling menus/textbox; GUI generator variables                         | `gui.md`, `gui_advanced.md`, `style.md`, `style_properties.md`                                       |
+| `config.*` / `preferences.*` / store variables                           | `config.md`, `preferences.md`, `store_variables.md`                                                  |
+| Music, sound, voice, movies                                              | `audio.md`, `audio_filters.md`, `voice.md`, `movie.md`                                               |
+| Save/load, rollback, persistent unlocks                                  | `save_load_rollback.md`, `persistent.md`                                                             |
+| Gallery, music room, replays, achievements, history log                  | `rooms.md`, `achievement.md`, `history.md`                                                           |
+| Text input, drag-and-drop, keymap, mouse cursors, gestures               | `input.md`, `drag_drop.md`, `keymap.md`, `mouse.md`, `gesture.md`                                    |
+| Translation / localization                                               | `translation.md`                                                                                     |
+| Colors, shaders, matrixcolor, 3D stage, Live2D                           | `color_class.md`, `matrixcolor.md`, `model.md`, `3dstage.md`, `live2d.md`                            |
+| Custom displayables / statements                                         | `cdd.md`, `cds.md`                                                                                   |
+| Misc `renpy.*` functions (random, notify, pause, quit…)                  | `other.md`, `file_python.md`                                                                         |
+| Debugging, console, reload, warp, lint                                   | `developer_tools.md`, `director.md`, `problems.md`                                                   |
+| Automated tests                                                          | `testcases.md`                                                                                       |
+| CLI automation / CI                                                      | `cli.md`, `launcher.md`                                                                              |
+| Build & distribute (PC/Mac/Linux), archives, updater                     | `build.md`, `updater.md`, `splashscreen_presplash.md`                                                |
+| Mobile & web                                                             | `android.md`, `ios.md`, `web.md`, `chromeos.md`, `downloader.md`, `iap.md`                           |
+| Accessibility, self-voicing                                              | `self_voicing.md`                                                                                    |
+| Version differences / upgrading old projects                             | `incompatible.md`, `changelog.md`                                                                    |
 
 ## Core language essentials
 
@@ -100,6 +102,7 @@ interpolation instead of f-strings. Triple-quoted strings behave specially
 (monologue mode), so don't use them as ordinary strings.
 
 **`define` vs `default`** (`python.md`, `save_load_rollback.md`):
+
 - `define x = ...` runs at init time and is treated as a **constant**. It isn't
   saved and shouldn't be changed later. Use it for `Character`s, config,
   transforms, and lookup tables.
@@ -113,6 +116,7 @@ interpolation instead of f-strings. Triple-quoted strings behave specially
   variables and styles aren't saved.
 
 **Characters & dialogue** (`dialogue.md`):
+
 ```renpy
 define e = Character("Eileen", color="#c8ffc8", image="eileen")
 
@@ -133,6 +137,7 @@ caller ends the game and goes back to the main menu. Labels that start with
 point.
 
 **Menus** (`menus.md`):
+
 ```renpy
 menu:
     "Where should we go?"            # optional say statement, shown with the choices
@@ -143,8 +148,8 @@ menu:
         pass
 ```
 
-**Images** (`displaying_images.md`): An image name is a *tag* followed by
-*attributes* (`eileen happy`). Showing an image with the same tag replaces the
+**Images** (`displaying_images.md`): An image name is a _tag_ followed by
+_attributes_ (`eileen happy`). Showing an image with the same tag replaces the
 old one. Files in `game/images/` (and its subfolders) are defined
 automatically: the extension and folder are dropped and the name is
 lowercased, so `images/eileen/Eileen Happy.png` becomes `eileen happy`.
@@ -153,6 +158,7 @@ image, and `with dissolve` applies a transition. Prefer WEBP/AVIF/PNG, and
 check `displaying_images.md` for the formats the target version supports.
 
 **Transforms & ATL** (`transforms.md`, `transform_properties.md`):
+
 ```renpy
 transform bounce:
     yoffset 0
@@ -161,6 +167,7 @@ transform bounce:
     repeat
 show eileen happy at center, bounce
 ```
+
 Look up the exact property names and warpers in the docs.
 
 **Screens** (`screens.md`, `screen_actions.md`): Screens are declarative. They
