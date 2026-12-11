@@ -1,5 +1,5 @@
 ---
-name: renpy
+name: renpy-skill
 description: Expert help for building visual novels and story games with the Ren'Py engine — writing and debugging .rpy scripts (dialogue, characters, labels, menus, choices, branching, variables), images and sprites, transforms and ATL animation, transitions, screens and screen language UI, GUI customization, styles, audio, save/load/rollback, persistent data, translation, Python inside Ren'Py, lint and automated testing, and building/distributing for PC, Android, iOS, and web. Use this skill whenever the user is working on a Ren'Py project or mentions Ren'Py, RenPy, .rpy/.rpyc files, `label start`, Character(), `screen` code, ATL, a visual novel / VN / dating sim / kinetic novel in Python, or a traceback.txt from a game — even if they don't name Ren'Py explicitly.
 ---
 
