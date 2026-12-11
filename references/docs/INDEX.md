@@ -1,4 +1,4 @@
-# Ren'Py 8.6.1 Documentation Index
+# Ren'Py 8.6.3 Documentation Index
 
 Mirrored from https://www.renpy.org/doc/html/ by `scripts/sync_docs.py`. Each entry links to the local Markdown copy;
 pages marked *(web only)* were not mirrored and must be read online.
@@ -11,7 +11,7 @@ pages marked *(web only)* were not mirrored and must be read online.
 ## The Ren'Py Language
 
 - [Language Basics](language_basics.md) `language_basics` (14 KB)
-- [Labels & Control Flow](label.md) `label` (15 KB)
+- [Labels & Control Flow](label.md) `label` (16 KB)
 - [Dialogue and Narration](dialogue.md) `dialogue` (22 KB)
 - [Displaying Images](displaying_images.md) `displaying_images` (27 KB)
 - [In-Game Menus](menus.md) `menus` (3 KB)
@@ -28,22 +28,22 @@ pages marked *(web only)* were not mirrored and must be read online.
 - [Translation](translation.md) `translation` (24 KB)
 - [Displayables](displayables.md) `displayables` (24 KB)
 - [Transforms](transforms.md) `transforms` (44 KB)
-- [Transform Properties](transform_properties.md) `transform_properties` (17 KB)
+- [Transform Properties](transform_properties.md) `transform_properties` (18 KB)
 - [Transitions](transitions.md) `transitions` (26 KB)
 - [Matrixcolor](matrixcolor.md) `matrixcolor` (11 KB)
 - [Layered Images](layeredimage.md) `layeredimage` (30 KB)
 - [3D Stage](3dstage.md) `3dstage` (16 KB)
-- [Live2D Cubism](live2d.md) `live2d` (16 KB)
+- [Live2D Cubism](live2d.md) `live2d` (18 KB)
 
 ## Customizing Ren'Py
 
 - [Styles](style.md) `style` (12 KB)
 - [Style Properties](style_properties.md) `style_properties` (39 KB)
-- [Screens and Screen Language](screens.md) `screens` (82 KB)
+- [Screens and Screen Language](screens.md) `screens` (84 KB)
 - [Screen Actions, Values, and Functions](screen_actions.md) `screen_actions` (63 KB)
 - [Special Screen Names](screen_special.md) `screen_special` (19 KB)
 - [Screen Language Optimization](screen_optimization.md) `screen_optimization` (21 KB)
-- [Configuration Variables](config.md) `config` (93 KB)
+- [Configuration Variables](config.md) `config` (95 KB)
 - [Preference Variables](preferences.md) `preferences` (10 KB)
 - [Store Variables](store_variables.md) `store_variables` (7 KB)
 - [Custom Mouse Cursors](mouse.md) `mouse` (4 KB)
@@ -54,7 +54,7 @@ pages marked *(web only)* were not mirrored and must be read online.
 - [Launcher](launcher.md) `launcher` (1 KB)
 - [Developer Tools](developer_tools.md) `developer_tools` (11 KB)
 - [Interactive Director](director.md) `director` (5 KB)
-- [Automated Testing](testcases.md) `testcases` (42 KB)
+- [Automated Testing](testcases.md) `testcases` (43 KB)
 
 ## Other Functionality
 
@@ -80,16 +80,17 @@ pages marked *(web only)* were not mirrored and must be read online.
 - [Advanced GUI](gui_advanced.md) `gui_advanced` (7 KB)
 - [Screens and Python](screen_python.md) `screen_python` (24 KB)
 - [Creator-Defined Displayables](cdd.md) `cdd` (13 KB)
-- [Creator-Defined Statements](cds.md) `cds` (20 KB)
+- [Creator-Defined Statements](cds.md) `cds` (22 KB)
 - [Custom Text Tags](custom_text_tags.md) `custom_text_tags` (4 KB)
 - [Character Callbacks](character_callbacks.md) `character_callbacks` (3 KB)
 - [File Access](file_python.md) `file_python` (4 KB)
 - [Color Class](color_class.md) `color_class` (7 KB)
 - [Matrix](matrix.md) `matrix` (2 KB)
-- [Model-Based Rendering](model.md) `model` (39 KB)
+- [Model-Based Rendering](model.md) `model` (40 KB)
 - [Other Functions and Variables](other.md) `other` (28 KB)
 - [_ren.py Files - Ren'Py in Python](ren_py.md) `ren_py` (3 KB)
 - [pygame](pygame.md) `pygame` (2 KB)
+- [pygame Events](pygame_events.md) `pygame_events` (21 KB)
 - [HTTPS/HTTP Fetch](fetch.md) `fetch` (4 KB)
 - [Screenshots](screenshot.md) `screenshot` (4 KB)
 - [Clipboard](clipboard.md) `clipboard` (2 KB)
@@ -128,9 +129,9 @@ pages marked *(web only)* were not mirrored and must be read online.
 
 ## Changes, License, and Credits
 
-- [Changelog (Ren'Py 7.x-)](changelog.md) `changelog` (275 KB)
+- [Changelog (Ren'Py 7.x-)](changelog.md) `changelog` (288 KB)
 - Changelog (Ren'Py 6.11 - 6.99) *(web only)*: https://www.renpy.org/doc/html/changelog6.html
-- [Incompatible Changes](incompatible.md) `incompatible` (55 KB)
+- [Incompatible Changes](incompatible.md) `incompatible` (56 KB)
 - License *(web only)*: https://www.renpy.org/doc/html/license.html
 - Credits *(web only)*: https://www.renpy.org/doc/html/credits.html
 - Ren'Py Development Sponsors *(web only)*: https://www.renpy.org/doc/html/sponsors.html
